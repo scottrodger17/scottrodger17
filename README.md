@@ -87,24 +87,55 @@ A self-hosted personal Security Operations Centre developed using a Raspberry Pi
 
 ---
 
-### PROJECT JARVIS — AWAKENING
+### PROJECT JARVIS - AWAKENING
 
-![Status](https://img.shields.io/badge/Status-Planned-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active_Development-2EA44F?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v0.5.0--alpha-blue?style=flat-square)
+![Tests](https://img.shields.io/badge/Automated_Tests-112_Passing-2EA44F?style=flat-square)
 
-A personal AI assistant designed to operate locally, combining conversational intelligence, voice interaction and secure automation.
+A local-first personal artificial intelligence assistant combining conversational intelligence, neural speech, encrypted memory and privacy-conscious system design.
 
-**Planned capabilities:**
+**Completed capabilities:**
 
-- Local large language models
-- Speech recognition and voice responses
-- Persistent memory
-- Personal knowledge management
-- Secure Sentinel integration
-- Custom desktop command centre
-- Controlled system automation
-- Mobile application
+- Local Qwen3 8B language model through Ollama
+- GPU-accelerated AI inference
+- Context-aware conversational intelligence
+- Whisper speech recognition
+- British neural voice synthesis using Piper
+- Persistent SQLite memory
+- Windows DPAPI encryption of stored memory values
+- Explicit confirmation before permanent memory changes
+- Memory retrieval and privacy controls
+- Backup and recovery verification
+- 112 passing automated tests
+- Version-controlled development using Git and GitHub
 
-**Development:** Beginning November 2026.
+**Current development:**
+
+- Cinematic desktop interface using PySide6
+- Animated intelligence core
+- Voice interaction visualisation
+- Live computer performance monitoring
+- Integrated conversation and memory panels
+
+**Future development:**
+
+- Authorised read-only Sentinel integration
+- Controlled computer automation
+- Secure Android companion application
+- Technical documentation and public portfolio release
+
+**Technologies:** Python, Ollama, Qwen3, Whisper, Piper, SQLite, Windows DPAPI, PySide6, PowerShell and Git.
+
+**Security approach:** Local-first processing, manual voice activation, explicit memory consent and restricted external capabilities. Automatic external actions are currently disabled.
+
+**Development milestone:** Stage 5A completed, November 2026.
+
+**Engineering checkpoint:** 47 committed files, 5,369 lines added and 112 passing automated tests.
+
+**Repository:** Private during development, pending comprehensive source security review.
+
+This project uses AI-assisted development alongside hands-on configuration, testing, troubleshooting and technical learning.
 
 ---
 
