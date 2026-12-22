@@ -22,17 +22,33 @@ CYBERSECURITY | IT INFRASTRUCTURE | ARTIFICIAL INTELLIGENCE
 
 ---
 
-## About Me
+## About me
 
-I am an HNC Cybersecurity student at Fife College, Scotland, with a passion for cybersecurity, networking, IT infrastructure and artificial intelligence.
+I'm Scott, an HNC Cyber Security student at Fife College in Scotland. I'm looking for an entry-level role in security operations, IT support or infrastructure. My background in customer service and leadership helps me explain technical problems clearly and work with people under pressure.
 
-Having successfully completed SQA Level 6 Cybersecurity, I am continuing my technical education through practical college laboratories, independent homelab development and personal technology projects.
+I built [Project Sentinel](https://github.com/scottrodger17/Project-Sentinel) to practise investigating security events in my Raspberry Pi homelab. One problem I had to solve was deciding what the dashboard could honestly report when two sources disagreed about device status.
 
-All HNC assessments and reports completed to date have been passed.
+## Featured Projects
 
-My background in customer service, leadership, sales and independent working complements my developing technical knowledge.
+### PROJECT SENTINEL V8.2 — SR17
 
-I am actively seeking entry-level opportunities in cybersecurity, security operations, IT support and infrastructure.
+![Status](https://img.shields.io/badge/Status-In_Development-00B8A9?style=flat-square)
+![Version](https://img.shields.io/badge/Version-V8.2-00E5D4?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Raspberry_Pi-111827?style=flat-square)
+
+A self-hosted cybersecurity monitoring platform and mini Security Operations Centre developed within an authorised Raspberry Pi homelab.
+
+I built a Python and Flask dashboard and a native Kotlin app for Samsung. When saved inventory and a monitoring feed showed different device totals, I traced where each figure came from and separated historical records from recent observations. The app also flags stale reports and displays manual Pi-hole snapshots.
+
+**How I tested it**
+
+- Ran 23 unit tests covering device counts, freshness and logout responses.
+- Checked sign-in, manual locking, idle locking and background locking on a Samsung phone.
+- Verified server-side sign-out using separate test sessions and checked the recovery archives against their checksums.
+
+V8.2 remains in isolated development. The public project documents the design, evidence and remaining release checks. Private source and home network details stay separate.
+
+[Explore Sentinel](https://github.com/scottrodger17/Project-Sentinel) · [Architecture](https://github.com/scottrodger17/Project-Sentinel/blob/main/docs/ARCHITECTURE.md) · [Test evidence](https://github.com/scottrodger17/Project-Sentinel/blob/main/docs/TESTING.md)
 
 ---
 
@@ -87,53 +103,7 @@ I am actively seeking entry-level opportunities in cybersecurity, security opera
 
 ---
 
-## Featured Projects
-
-### PROJECT SENTINEL V8.2 — SR17
-
-![Status](https://img.shields.io/badge/Status-In_Development-00B8A9?style=flat-square)
-![Version](https://img.shields.io/badge/Version-V8.2-00E5D4?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Raspberry_Pi-111827?style=flat-square)
-
-A self-hosted cybersecurity monitoring platform and mini Security Operations Centre developed within an authorised Raspberry Pi homelab.
-
-**Development features:**
-
-- Network discovery and device monitoring
-- Interactive network topology
-- Security event monitoring and investigation
-- Incident management and audit history
-- Local security intelligence
-- Infrastructure health monitoring
-- Daily SOC security briefings
-- Responsive desktop and mobile interfaces
-- Secure remote access through Tailscale
-- Authentication and session management
-- Backup, integrity verification and rollback procedures
-
-**Current release status:**
-
-V8.2 is undergoing isolated development and validation. The previous V7.1 production baseline is preserved to maintain stability.
-
-Live data integration, authentication testing, mobile acceptance and controlled production release remain part of the development roadmap.
-
-**Planned integrations:**
-
-- Pi-hole DNS intelligence
-- Native Android application
-- JARVIS intelligence integration
-
-**Technologies:** Python, Flask, JavaScript, HTML, CSS, SQLite, Linux, Docker, Git and Raspberry Pi.
-
-**Security approach:** Development isolation, authenticated access, controlled deployment, backups, regression testing and responsible handling of monitoring data.
-
-The public repository contains sanitised technical documentation and illustrative design previews, not production source code or private network information.
-
-**Public portfolio:**
-
-[View Project Sentinel](https://github.com/scottrodger17/Project-Sentinel)
-
----
+## Other projects
 
 ### PROJECT JARVIS — AWAKENING
 
